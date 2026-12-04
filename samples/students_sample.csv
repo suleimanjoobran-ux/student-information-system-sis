@@ -1,0 +1,3 @@
+university_no,full_name,id_type,id_number,department_code,semester_no,advisor
+260101,طالب نموذجي أول,national,19950000101,PHARM,1,advisor1
+260102,طالبة نموذجية ثانية,passport,P1234567,PHARM,2,
